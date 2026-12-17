@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Build & PyInstaller
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Testing & linting
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dados fiscais sensíveis (nunca subir XMLs reais)
+xmls/*
+!xmls/.gitkeep
+*.xml
+*.zip
+*.xlsx
+*.csv
+*.pdf
